@@ -1,0 +1,132 @@
+# 户部尚赢期货量化交易系统依赖包
+
+# 核心数据处理依赖
+pandas>=1.5.0
+numpy>=1.21.0
+scipy>=1.9.0
+
+# 数据可视化依赖
+matplotlib>=3.6.0
+seaborn>=0.11.0
+plotly>=5.10.0
+
+# 日志和配置管理
+loguru>=0.6.0
+pyyaml>=6.0
+configparser>=5.3.0
+
+# 数据获取和网络请求
+requests>=2.28.0
+urllib3>=1.26.0
+pytdx>=1.72
+akshare>=1.9.0
+yfinance>=0.2.0
+
+# 数据库和存储
+sqlite3
+sqlalchemy>=1.4.0
+pymongo>=4.0.0
+
+# 新架构相关依赖
+asyncpg>=0.30.0
+aiosqlite>=0.21.0
+aiohttp>=3.12.0
+redis>=6.2.0
+
+# GUI界面依赖
+tkinter
+pillow>=9.0.0
+ttkthemes>=3.2.0
+
+# Web框架和API
+flask>=2.2.0
+flask-cors>=3.0.0
+flask-socketio>=5.3.0
+fastapi>=0.85.0
+uvicorn>=0.18.0
+websockets>=10.4
+
+# 机器学习和算法
+scikit-learn>=1.1.0
+xgboost>=1.6.0
+lightgbm>=3.3.0
+tensorflow>=2.10.0
+torch>=1.12.0
+
+# 技术指标计算
+talib>=0.4.0
+ta>=0.10.0
+pandas-ta>=0.3.0
+
+# 时间和日期处理
+python-dateutil>=2.8.0
+pytz>=2022.1
+arrow>=1.2.0
+
+# 数学和统计
+statsmodels>=0.13.0
+sympy>=1.11.0
+
+# 系统和进程管理
+psutil>=5.9.0
+schedule>=1.2.0
+apscheduler>=3.9.0
+
+# 文件处理
+openpyxl>=3.0.0
+xlsxwriter>=3.0.0
+xlrd>=2.0.0
+python-docx>=0.8.0
+pypdf2>=3.0.0
+
+# 网络和通信
+paramiko>=2.11.0
+ftplib
+smtplib
+email-validator>=1.3.0
+
+# 加密和安全
+cryptography>=37.0.0
+bcrypt>=3.2.0
+pyjwt>=2.4.0
+
+# 测试和调试
+pytest>=7.1.0
+pytest-cov>=3.0.0
+pytest-mock>=3.8.0
+debugpy>=1.6.0
+
+# 代码质量
+black>=22.6.0
+flake8>=5.0.0
+mypy>=0.971
+
+# 多线程和异步
+threading
+asyncio
+concurrent.futures
+multiprocessing
+
+# 其他工具库
+tqdm>=4.64.0
+colorama>=0.4.5
+rich>=12.5.0
+click>=8.1.0
+fire>=0.4.0
+typer>=0.6.0
+
+# 金融数据专用
+quantlib>=1.29
+zipline-reloaded>=2.2.0
+backtrader>=1.9.0
+pyfolio>=0.9.0
+
+# 实时数据和消息队列
+redis>=4.3.0
+celery>=5.2.0
+rabbitmq>=0.2.0
+
+# 云服务和部署
+boto3>=1.24.0
+docker>=6.0.0
+kubernetes>=24.2.0
