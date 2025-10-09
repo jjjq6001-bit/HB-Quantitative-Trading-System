@@ -46,8 +46,7 @@ def enhanced_start_monitoring():
         # 创建监控实例
         config = {
             'update_interval': 30,
-            'alert_threshold': 9.5,
-            'wechat_webhook': ''
+            'alert_threshold': 9.5
         }
 
         monitor = monitor_class(config) if monitor_class.__name__ == 'RealTimeLimitUpMonitor' else monitor_class()
@@ -104,8 +103,7 @@ def enhanced_stop_monitoring():
         # 创建监控实例并停止
         config = {
             'update_interval': 30,
-            'alert_threshold': 9.5,
-            'wechat_webhook': ''
+            'alert_threshold': 9.5
         }
 
         monitor = monitor_class(config) if monitor_class.__name__ == 'RealTimeLimitUpMonitor' else monitor_class()
@@ -181,8 +179,7 @@ def enhanced_monitoring_statistics():
         # 创建监控实例并获取统计
         config = {
             'update_interval': 30,
-            'alert_threshold': 9.5,
-            'wechat_webhook': ''
+            'alert_threshold': 9.5
         }
 
         monitor = monitor_class(config) if monitor_class.__name__ == 'RealTimeLimitUpMonitor' else monitor_class()
